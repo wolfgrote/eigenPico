@@ -1,6 +1,6 @@
 # eigenPico
 
-Eine Portierung bzw. Integration der **Eigen** C++ Bibliothek für den **Raspberry Pi Pico** (RP2040).
+Integration of **Eigen** C++ linear algebra library for **Raspberry Pi Pico2** (RP2350).
 
 ## First step
 
@@ -9,7 +9,7 @@ Eine Portierung bzw. Integration der **Eigen** C++ Bibliothek für den **Raspber
 
 ### Installation & Build
 ```bash
-git clone https://github.com
+git clone https://github.com/wolfgrote/eigenPico
 cd eigenPico
 mkdir build && cd build
 cmake ..
