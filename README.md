@@ -5,7 +5,7 @@ Eine Portierung bzw. Integration der **Eigen** C++ Bibliothek für den **Raspber
 ## First step
 
 ### Dependencies
-* [Raspberry Pi Pico SDK](https://github.com)
+* [Raspberry Pi Pico SDK](https://github.com/raspberrypi/pico-sdk)
 
 ### Installation & Build
 ```bash
