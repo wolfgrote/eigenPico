@@ -6,6 +6,7 @@ Integration of **Eigen** C++ linear algebra library for **Raspberry Pi Pico2** (
 
 ### Dependencies
 * [Raspberry Pi Pico SDK](https://github.com/raspberrypi/pico-sdk)
+* [Eigen](https://libeigen.gitlab.io/)
 
 ### Installation & Build
 ```bash
